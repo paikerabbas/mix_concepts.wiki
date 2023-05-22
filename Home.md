@@ -7,5 +7,5 @@ It also contains some small definitions and concepts.
 
 
 
-[Delete Command Quickly](wiki/Delete-Command-Quickly)
+[Delete Command Quickly](wiki/Delete-Command-Quickly)\
 [Syntactic Sugar](wiki/Syntactic-sugar)
