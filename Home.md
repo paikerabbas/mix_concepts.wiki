@@ -8,4 +8,5 @@ It also contains some small definitions and concepts.
 
 
 [Delete Command Quickly](wiki/Delete-Command-Quickly)\
-[Syntactic Sugar](wiki/Syntactic-sugar)
+[Syntactic Sugar](wiki/Syntactic-sugar)\
+[MacBook Keyboard Shortcuts](wiki/MacBook-keyboard-shortcuts)
