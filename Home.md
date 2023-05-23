@@ -10,4 +10,4 @@ It also contains some small definitions and concepts.
 [Delete Command Quickly](wiki/Delete-Command-Quickly)\
 [Syntactic Sugar](wiki/Syntactic-sugar)\
 [MacBook Keyboard Shortcuts](wiki/MacBook-keyboard-shortcuts)\
-[Hard Disk missing on Mac](wiki/Hard-disk-missing-on-Mac)\
+[Hard Disk missing on Mac](wiki/Hard-disk-missing-on-Mac)
