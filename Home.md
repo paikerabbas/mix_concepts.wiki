@@ -11,4 +11,4 @@ It also contains some small definitions and concepts.
 [Syntactic Sugar](wiki/Syntactic-sugar)\
 [MacBook Keyboard Shortcuts](wiki/MacBook-keyboard-shortcuts)\
 [Hard Disk missing on Mac](wiki/Hard-disk-missing-on-Mac)\
-[Mac Book Pro Intro](wiki/Mac-Book-Pro-Intro)
+[MacBook Pro Intro](wiki/MacBook-Pro-Intro)
