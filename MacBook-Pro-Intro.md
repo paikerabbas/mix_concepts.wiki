@@ -55,6 +55,9 @@ drwx------+  4 paikerabbas  staff    128 Dec  1 10:59 Pictures
 drwxr-xr-x+  4 paikerabbas  staff    128 Dec  1 09:50 Public
 ```
 
+$ means bash shell
+% means z shell
+
 Shell
 
 ![image](https://github.com/paikerabbas/mix_concepts/assets/58086987/640e1259-0eda-40ab-8296-f05e68980c5c)
@@ -68,5 +71,83 @@ Spotlight Search (cmd + spacebar)
 
 type "terminal" and open it.
 
+> When you start terminal you are in home directory. (~)
+
+clear (to clear the screen)
+but nothing is lost. You can scroll and see all the typed commands above.
+
+Navigate to root directory (/)
+cd /
 
 
+Navigate to Users directory.
+cd /Us (press tab, and autocompletion feature will complete as below)
+cd /Users/
+
+/Users/paikerabbas/personal/testdir
+/Users/paikerabbas/personal/testdi2
+Absolute path
+
+/Users/paikerabbas/personal/testdir
+
+if you are anywhere in the path you need to write this absolute path and you will move to this directory.
+
+Relative path
+
+from the home dir type below (relative path)
+cd personal/testdir
+
+cd ../../testdir2
+
+touch index.html
+
+touch is used to change file access and modification times. If file is not exists, then it creates one.
+
+you can create many files in the single command.
+
+touch index.html style.csss scriipt.js
+
+
+modify file inside a directory
+touch path/insedx.ihtml
+
+(how to change the existing file name and extension)
+
+To create a directory
+mkdir web-dev (creates a directory in the current directory)
+
+To create directory inside another directory
+mkdir path/test-dir
+
+create file with space in name like below.
+
+mkdir dirof paiker
+so this will create 2 dir dirof and paiker
+
+So use the back slash like below.
+
+mkdir dirof\ paiker
+
+remove a file 
+rm index.html
+remove multiple files
+rm index.html style.css
+
+remove refectory
+rmdir dir_name
+
+remove multiple directories 
+rmdir space with\ space
+
+rm -r path (-r is dangerous flag)
+
+ 
+rmdir works if that is empty or doesn't contain any dire or file
+
+Note :- if the file is deleted by rm command it can not be reverted.
+
+
+Note:- what is ru in zip 
+
+
+cp web-dev/index.html /tmp
