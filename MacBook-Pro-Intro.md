@@ -151,3 +151,24 @@ Note:- what is ru in zip
 
 
 cp web-dev/index.html /tmp
+cp web-dev/index.html ./
+
+cp -r web-dev ~
+(r is used for the recursive )
+
+This will move allies and folders inside home directory.
+
+mv ../web-dev ./testdir (no need of -r flag)
+
+
+cd testdir
+rm -r web-dev
+
+mv index.html index2.html (rename)
+mv index2.html web-dev (move)
+
+rename a folder (even it has files)
+mv test_dir testdirnewname
+
+understand the rebase vs merge
+
