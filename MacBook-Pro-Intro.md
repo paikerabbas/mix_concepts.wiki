@@ -1,8 +1,59 @@
-Lets do some terminal magic.
+Let's do some terminal magic.
+
+
+cd / --> move to root directory (/)
+
+```
+paikerabbas@Paikers-MBP / $ pwd
+/
+paikerabbas@Paikers-MBP / $ ls -l
+total 9
+drwxrwxr-x  25 root  admin   800 May 23 14:59 Applications
+drwxr-xr-x  66 root  wheel  2112 Jan 17 10:50 Library
+drwxr-xr-x@  9 root  wheel   288 Jan  1  2020 System
+drwxr-xr-x   5 root  admin   160 Dec  1 09:50 Users
+drwxr-xr-x   3 root  wheel    96 May  7 21:51 Volumes
+drwxr-xr-x@ 38 root  wheel  1216 Jan  1  2020 bin
+drwxrwxr-t   2 root  admin    64 Jan  1  2020 cores
+dr-xr-xr-x   3 root  wheel  4553 May  7 21:51 dev
+lrwxr-xr-x@  1 root  wheel    11 Jan  1  2020 etc -> private/etc
+lrwxr-xr-x   1 root  wheel    25 May  7 21:51 home -> /System/Volumes/Data/home
+drwxr-xr-x   2 root  wheel    64 Jan  1  2020 opt
+drwxr-xr-x   6 root  wheel   192 Jan  1  2020 private
+drwxr-xr-x@ 65 root  wheel  2080 Jan  1  2020 sbin
+lrwxr-xr-x@  1 root  wheel    11 Jan  1  2020 tmp -> private/tmp
+drwxr-xr-x@ 11 root  wheel   352 Jan  1  2020 usr
+lrwxr-xr-x@  1 root  wheel    11 Jan  1  2020 var -> private/var
+```
+
+users decretory --> (/Users)
+
+```
+paikerabbas@Paikers-MBP Users $ pwd
+/Users
+paikerabbas@Paikers-MBP Users $ ls -l
+total 0
+drwxrwxrwt   4 root         wheel   128 May  7 21:49 Shared
+drwxr-xr-x+ 56 paikerabbas  staff  1792 May 26 12:16 paikerabbas
+```
 
 cd --> move to Home directory.
 
-cd / --> move to root directory
+```
+paikerabbas@Paikers-MBP ~ $ pwd
+/Users/paikerabbas
+paikerabbas@Paikers-MBP ~ $ ls -l
+total 160
+drwx------@  3 paikerabbas  staff     96 Dec 21 17:26 Applications
+drwx------+  8 paikerabbas  staff    256 May 27 15:57 Desktop
+drwx------+ 54 paikerabbas  staff   1728 May 27 15:58 Documents
+drwx------@ 98 paikerabbas  staff   3136 May 27 23:42 Downloads
+drwx------@ 70 paikerabbas  staff   2240 May  7 20:34 Library
+drwx------   6 paikerabbas  staff    192 May 23 08:22 Movies
+drwx------+  5 paikerabbas  staff    160 May  5 13:27 Music
+drwx------+  4 paikerabbas  staff    128 Dec  1 10:59 Pictures
+drwxr-xr-x+  4 paikerabbas  staff    128 Dec  1 09:50 Public
+```
 
 Shell
 
@@ -13,4 +64,9 @@ zsh (Z-Shell)
 
 Finder window 
 
-spotlight search (cmd*spacebar)
+Spotlight Search (cmd + spacebar)
+
+type "terminal" and open it.
+
+
+
