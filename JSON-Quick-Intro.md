@@ -73,7 +73,7 @@ Most of the programming languages provides the functionality to parse the JSON o
 
 For example(e.g.), in JavaScript, you can use below methods for JSON.
 
-```json
-JSON.parse() --> To parse a JSON string into an object.
-JSON.stringify() To generate a JSON string from an object.
+```javasscript
+JSON.parse() -- To parse a JSON string into an object.
+JSON.stringify() -- To generate a JSON string from an object.
 ```
