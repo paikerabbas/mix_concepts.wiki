@@ -1,4 +1,3 @@
-### File and Directory Manipulation in the Command Line
 
 ### Introduction:
 In this article, we will explore some useful commands for manipulating files and directories in the command line. Understanding these commands will allow you to efficiently copy, move, rename, and remove files and directories.
