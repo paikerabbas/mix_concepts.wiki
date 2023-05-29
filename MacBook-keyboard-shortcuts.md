@@ -1,9 +1,5 @@
 Below are some short cut for MacBook keyboard
 
-To type the backslash \ use the below shortcut
-```
-Shift + Option + 7 --> \
-```
 
 To type the ~(told) symbol use the below shortcut
 ```
@@ -25,6 +21,28 @@ Option + 9 --> }
 To type the pipe symbol use the below shortcut
 ```
 Option + 7 --> |
+```
+
+To type the backslash \ use the below shortcut
+```
+Shift + Option + 7 --> \
+```
+
+### screenshot shortcut keys
+
+Take screenshot and save to desktop
+```
+Cmd + Shift + 3
+```
+
+Allow to select portion of screen and save it to desktop
+```
+Cmd + Shift + 4
+```
+
+Allow to capture a the selected screen and it goes to your clipboard
+```
+Cmd + Shift + Ctrl + 4
 ```
 
 
