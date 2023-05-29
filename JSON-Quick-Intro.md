@@ -1,0 +1,78 @@
+##  **J**ava**S**cript **O**bject **N**otation (JSON)
+
+JSON is a data representation technique.
+
+JSON is a lightweight data interchange format commonly used for representing structured data. It is widely used in web development and API communication. JSON data is represented in a simple and human-readable format that is easy to parse and generate.
+
+### JSON Data Types
+JSON represents data as key-value pairs, similar to objects in JavaScript. It supports below data types.
+
+>**Anything in JSON is a valid JavaScript.**
+
+
+<html xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:w="urn:schemas-microsoft-com:office:word"
+xmlns:m="http://schemas.microsoft.com/office/2004/12/omml"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+Data Type | Example
+-- | --
+Strings | “Hello World“
+Numbers | 1, 1.2, -20, 1.2e10
+Booleans | true/false
+null | null
+Arrays | [1, 2, 3], [“Hello“,  “World“]
+Objects | {"key":"value"} {"age":30}
+
+</html>
+
+### Syntax 
+JSON syntax is derived from JavaScript object notation. It uses curly braces **```{}```** to define objects and square brackets **```[]```** to define arrays. Key-value pairs are separated by a colon **```:```** and individual items are separated by commas **```,```**.
+
+### Example 
+Below is an example of a simple JSON object representing a person's information:
+
+```
+{
+  "name": "John Doe",
+  "age": 30,
+  "email": "johndoe@example.com",
+  "isStudent": false,
+  "hobbies": ["reading", "playing guitar", "running"],
+  "address": {
+    "street": "123 Main St",
+    "city": "New York",
+    "country": "USA"
+  }
+}
+```
+
+Above example represents a JSON object of complex custom object which has attributes as below.
+
+**name** of type string with value **"John Doe"**\
+**age** of type number with value **30**\
+**isStudent** of type **boolean** with value **false**\
+**hobbies** is of **type array** which has values **"reading", "playing guitar", "running"**\
+**address** is of custom **object type** which has the bellow attributes.\
+**street** of type **string** with value **"123 Main St"**\
+**city** of type **string** with value **"New York"**\
+**country** of type **string** with value **"USA"**
+
+
+### Usage
+JSON is widely used in various contexts, such as:
+
+Data interchange between client and server in web applications\
+Configuration files for applications and services\
+Storing and transmitting structured data in APIs\
+Storing and exchanging data in NoSQL databases
+
+### Parsing and Generating JSON
+
+Most of the programming languages provides the functionality to parse the JSON object to String and String to JSON object.
+
+For example(e.g.), in JavaScript, you can use below methods for JSON.
+```
+JSON.parse() --> To parse a JSON string into an object.
+JSON.stringify() To generate a JSON string from an object.
+```
