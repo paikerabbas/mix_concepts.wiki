@@ -240,12 +240,4 @@ mv test_dir testdirnewname
 TODO
 understand the rebase vs merge
 
-## JavaScript
-
-```javascript
-function greet() {
-    console.log("Hello, World!");
-}
-
-greet();
 
