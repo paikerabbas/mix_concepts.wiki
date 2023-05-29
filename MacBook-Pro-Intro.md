@@ -240,10 +240,12 @@ mv test_dir testdirnewname
 TODO
 understand the rebase vs merge
 
-```python
-print("Hello, World!")
+## JavaScript
 
-
-function add(a, b) {
-    return a + b;
+```javascript
+function greet() {
+    console.log("Hello, World!");
 }
+
+greet();
+
