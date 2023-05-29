@@ -16,9 +16,9 @@ The first command copies the index.html file from the web-dev directory to the /
 ### Copying Directories:
 To copy the contents of an entire directory, including all files and subdirectories, use the -r (recursive) flag with the cp command. For example:
 
-```
+```bash
 cp -r web-dev ~
-``
+```
 
 This command copies the entire web-dev directory and its contents to your home directory (~).
 
