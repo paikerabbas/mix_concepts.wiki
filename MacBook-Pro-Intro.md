@@ -6,7 +6,7 @@ Let's play with some commands on terminal.
 cd / --> move to root directory (/)
 
 
-```
+```terminal 
 paikerabbas@Paikers-MBP / $ pwd
 /
 paikerabbas@Paikers-MBP / $ ls -l
