@@ -12,4 +12,5 @@ It also contains some small definitions and concepts.
 [MacBook Keyboard Shortcuts](wiki/MacBook-keyboard-shortcuts)\
 [Hard Disk missing on Mac](wiki/Hard-disk-missing-on-Mac)\
 [MacBook Pro Intro](wiki/MacBook-Pro-Intro)\
-[JSON Quick Intro](wiki/JSON-Quick-Intro)
+[JSON Quick Intro](wiki/JSON-Quick-Intro)\
+[File & Directory Manipulation in CLI](wiki/File-and-Directory-Manipulation-in-the-Command-Line)
