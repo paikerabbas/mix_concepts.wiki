@@ -32,39 +32,39 @@ Shift + Option + 7 --> \
 
 Take screenshot and save to desktop
 ```
-Cmd + Shift + 3
+Command + Shift + 3
 ```
 
 Allow to select portion of screen and save it to desktop
 ```
-Cmd + Shift + 4
+Command + Shift + 4
 ```
 
 Allow to capture a the selected screen and it goes to your clipboard
 ```
-Cmd + Shift + Ctrl + 4
+Command + Shift + Ctrl + 4
 ```
 
 ### Major shortcut keys
 
 To open spotlight search
 ```
-Cmd + Spacebar
+Command + Spacebar
 ```
 
 To maximise text
 ```
-Cmd + (+)
+Command + (+)
 ```
 
 To minimise text
 ```
-Cmd + (-)
+Command + (-)
 ```
 
 Clear the screen
 ```
-Cmd + k
+Command + k
 ```
 
 
