@@ -87,9 +87,12 @@ paikerabbas@Paikers-MBP ~ $ pwd
 /Users/paikerabbas
 ```
 
-To clear the screen
+### Clear terminal (clear)
+
+To clear the screen use the clear command as below
 ```
-clear
+paikerabbas@Paikers-MBP ~ % clear
+paikerabbas@Paikers-MBP ~ %
 ```
 
 but nothing is lost. You can scroll and see all the typed commands above.
@@ -99,12 +102,14 @@ Another alternate shortcut to clear the screen.
 Command + k
 ```
 
+### Move between directories/ Change Directory (cd)
+
 Navigate to root directory (/) from anywhere type below command
 ```
 cd /
 ```
 
-Navigate to Users directory.
+Navigate to Users directory (/Users) from anywhere type below command
 ```
 cd /Us (press tab, and autocompletion feature will complete as below)
 cd /Users/
