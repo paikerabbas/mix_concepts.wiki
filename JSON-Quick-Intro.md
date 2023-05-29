@@ -32,7 +32,7 @@ JSON syntax is derived from JavaScript object notation. It uses curly braces **`
 ### Example 
 Below is an example of a simple JSON object representing a person's information:
 
-```
+```json
 {
   "name": "John Doe",
   "age": 30,
@@ -72,7 +72,8 @@ Storing and exchanging data in NoSQL databases
 Most of the programming languages provides the functionality to parse the JSON object to String and String to JSON object.
 
 For example(e.g.), in JavaScript, you can use below methods for JSON.
-```
+
+```json
 JSON.parse() --> To parse a JSON string into an object.
 JSON.stringify() To generate a JSON string from an object.
 ```
