@@ -45,5 +45,20 @@ Allow to capture a the selected screen and it goes to your clipboard
 Cmd + Shift + Ctrl + 4
 ```
 
+### Major shortcut keys
 
+To open spotlight search
+```
+Cmd + Spacebar
+```
+
+To maximise text
+```
+Cmd + (+)
+```
+
+To minimise text
+```
+Cmd + (-)
+```
 
