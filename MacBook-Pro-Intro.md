@@ -1,7 +1,10 @@
-Let's do some terminal magic.
+Let's play with some commands on terminal.
 
+
+### Root directory (/)
 
 cd / --> move to root directory (/)
+
 
 ```
 paikerabbas@Paikers-MBP / $ pwd
@@ -26,6 +29,8 @@ drwxr-xr-x@ 11 root  wheel   352 Jan  1  2020 usr
 lrwxr-xr-x@  1 root  wheel    11 Jan  1  2020 var -> private/var
 ```
 
+### User's Directory (/Users)
+
 users decretory --> (/Users)
 
 ```
@@ -36,6 +41,8 @@ total 0
 drwxrwxrwt   4 root         wheel   128 May  7 21:49 Shared
 drwxr-xr-x+ 56 paikerabbas  staff  1792 May 26 12:16 paikerabbas
 ```
+
+### Home Directory (~)
 
 cd --> move to Home directory.
 
@@ -55,120 +62,176 @@ drwx------+  4 paikerabbas  staff    128 Dec  1 10:59 Pictures
 drwxr-xr-x+  4 paikerabbas  staff    128 Dec  1 09:50 Public
 ```
 
-$ means bash shell
-% means z shell
+> $ means bash shell
+> % means z shell
 
-Shell
+### Shell
+Shell is a tool/software which lets you execute commands to perform operations in the Kernel.
 
 ![image](https://github.com/paikerabbas/mix_concepts/assets/58086987/640e1259-0eda-40ab-8296-f05e68980c5c)
 
-Bash-Shell
+bash (Bash-Shell)\
 zsh (Z-Shell)
 
-Finder window 
+Finder window
+Option + Command + Spacebar
 
-Spotlight Search (cmd + spacebar)
+Spotlight Search 
+Command + Spacebar
 
-type "terminal" and open it.
+Type "terminal" in searchbox box and open it.
 
-> When you start terminal you are in home directory. (~)
+**When you start terminal you are in home directory. (~)**
+```
+paikerabbas@Paikers-MBP ~ $ pwd
+/Users/paikerabbas
+```
 
-clear (to clear the screen)
+To clear the screen
+```
+clear
+```
+
 but nothing is lost. You can scroll and see all the typed commands above.
 
-Navigate to root directory (/)
-cd /
+Another alternate shortcut to clear the screen.
+```
+Command + k
+```
 
+Navigate to root directory (/) from anywhere type below command
+```
+cd /
+```
 
 Navigate to Users directory.
+```
 cd /Us (press tab, and autocompletion feature will complete as below)
 cd /Users/
+```
 
+Absolute path (It starts with /Users)
+```
 /Users/paikerabbas/personal/testdir
 /Users/paikerabbas/personal/testdi2
-Absolute path
-
-/Users/paikerabbas/personal/testdir
+```
 
 if you are anywhere in the path you need to write this absolute path and you will move to this directory.
+```
+/Users/paikerabbas/personal/testdi2
+```
 
 Relative path
 
 from the home dir type below (relative path)
+```
 cd personal/testdir
+```
 
+Now change directory to testdir2, use the relative path as below.
+```
 cd ../../testdir2
+```
 
-touch index.html
-
+> touch command
 touch is used to change file access and modification times. If file is not exists, then it creates one.
 
-you can create many files in the single command.
+```
+touch index.html
+```
 
+You can create many files in the single command.
+```
 touch index.html style.csss scriipt.js
-
+```
 
 modify file inside a directory
+```
 touch path/insedx.ihtml
+```
 
-(how to change the existing file name and extension)
+(how to change the existing file name and extension)(with mv command)
 
 To create a directory
+```
 mkdir web-dev (creates a directory in the current directory)
+```
 
 To create directory inside another directory
+```
 mkdir path/test-dir
+```
 
-create file with space in name like below.
-
+Create file with space in name like below.
+```
 mkdir dirof paiker
-so this will create 2 dir dirof and paiker
+```
 
+But this will create two files named "dirof" and "paiker".
 So use the back slash like below.
-
+```
 mkdir dirof\ paiker
+```
 
-remove a file 
+Remove a file 
+```
 rm index.html
-remove multiple files
+```
+
+Remove multiple files
+```
 rm index.html style.css
+```
 
-remove refectory
+Remove directory 
+```
 rmdir dir_name
+```
 
-remove multiple directories 
+Remove multiple directories 
+```
 rmdir space with\ space
+```
 
 rm -r path (-r is dangerous flag)
 
- 
 rmdir works if that is empty or doesn't contain any dire or file
 
 Note :- if the file is deleted by rm command it can not be reverted.
 
-
 Note:- what is ru in zip 
 
-
+Copy 
+```
 cp web-dev/index.html /tmp
 cp web-dev/index.html ./
+```
 
+Copy all the contents of directory.
+```
 cp -r web-dev ~
 (r is used for the recursive )
+```
+This will move all files and folders inside home directory.
 
-This will move allies and folders inside home directory.
-
+```
 mv ../web-dev ./testdir (no need of -r flag)
-
+```
 
 cd testdir
 rm -r web-dev
 
+Move and Rename
+```
 mv index.html index2.html (rename)
 mv index2.html web-dev (move)
+```
 
-rename a folder (even it has files)
+Rename a folder (even it has files)
+```
 mv test_dir testdirnewname
+```
 
+TODO
 understand the rebase vs merge
 
