@@ -1,14 +1,16 @@
-File and Directory Manipulation in the Command Line
+### File and Directory Manipulation in the Command Line
 
 Introduction:
 In this article, we will explore some useful commands for manipulating files and directories in the command line. Understanding these commands will allow you to efficiently copy, move, rename, and remove files and directories.
 
-Copying Files:
+### Copying Files:
 To make a copy of a file, use the cp command followed by the source file path and the destination path. For example:
-bash
-Copy code
+
+```bash
 cp web-dev/index.html /tmp
 cp web-dev/index.html ./
+```
+
 The first command copies the index.html file from the web-dev directory to the /tmp directory. The second command copies it to the current directory.
 
 Copying Directories:
