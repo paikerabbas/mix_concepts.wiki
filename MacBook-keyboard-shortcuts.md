@@ -62,3 +62,9 @@ To minimise text
 Cmd + (-)
 ```
 
+Clear the screen
+```
+Cmd + k
+```
+
+
