@@ -54,7 +54,7 @@ The first command navigates to the testdir directory, and the second command rem
 
 ### Conclusion:
 
-        With these commands, you can easily manipulate files and directories in the command line. By mastering these techniques, you'll become more proficient in managing and organizing your files during development tasks.
+With these commands, you can easily manipulate files and directories in the command line. By mastering these techniques, you'll become more proficient in managing and organizing your files during development tasks.
 
 Please note that executing these commands should be done with caution, as they can modify or delete your files and directories. Always double-check your commands before executing them.
 
