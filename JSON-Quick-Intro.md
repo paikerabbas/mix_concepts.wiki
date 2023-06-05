@@ -7,9 +7,6 @@ JSON is a lightweight data interchange format commonly used for representing str
 ### JSON Data Types
 JSON represents data as key-value pairs, similar to objects in JavaScript. It supports below data types.
 
->**Anything in JSON is a valid JavaScript.**
-
-
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:w="urn:schemas-microsoft-com:office:word"
 xmlns:m="http://schemas.microsoft.com/office/2004/12/omml"
@@ -25,6 +22,8 @@ Arrays | [1, 2, 3], [“Hello“,  “World“]
 Objects | {"key":"value"} {"age":30}
 
 </html>
+
+**Anything in JSON is a valid JavaScript.**
 
 ### Syntax 
 JSON syntax is derived from JavaScript object notation. It uses curly braces **```{}```** to define objects and square brackets **```[]```** to define arrays. Key-value pairs are separated by a colon **```:```** and individual items are separated by commas **```,```**.
