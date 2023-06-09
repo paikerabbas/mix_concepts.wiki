@@ -72,7 +72,38 @@ Most of the programming languages provides the functionality to parse the JSON s
 
 For example(e.g.), in JavaScript, you can use below methods.
 
-```javasscript
+```JavaScript
 JSON.parse(json_str) -- To parse a JSON string into an JavaScript object.
 JSON.stringify(js_object) -- To generate a JSON string from a JavaScript object.
 ```
+
+### Examples in JavaScript
+
+**JSON.stringify()** is a method in JavaScript that converts a JavaScript object or value to a JSON string. It serializes the object or value, converting its properties and values into a string representation in the JSON format.
+
+Here's an example usage of JSON.stringify():
+
+```JavaScript
+const obj = { name: 'John', age: 25, city: 'New York' };
+const jsonString = JSON.stringify(obj);
+
+console.log(jsonString);
+// Output: {"name":"John","age":25,"city":"New York"}
+```
+
+In this example, the obj JavaScript object is serialized using JSON.stringify(), resulting in a JSON string representation of the object.
+
+
+**JSON.parse()** is a method in JavaScript that parse JSON string to JavaScript object. To deserialize a JSON string back into a JavaScript object, you can use the JSON.parse() method.
+
+
+```JavaScript 
+const jsonString = '{"name":"John","age":25,"city":"New York"}';
+const obj = JSON.parse(jsonString);
+
+console.log(obj);
+// Output: { name: 'John', age: 25, city: 'New York' }
+```
+
+In this example, the JSON string jsonString is deserialized using JSON.parse(), resulting in a JavaScript object representation of the JSON data.
+
