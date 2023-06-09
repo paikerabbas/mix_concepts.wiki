@@ -68,11 +68,11 @@ Storing and exchanging data in NoSQL databases
 
 ### Parsing and Generating JSON
 
-Most of the programming languages provides the functionality to parse the JSON object to String and String to JSON object.
+Most of the programming languages provides the functionality to parse the JSON string to object and Object to JSON string.
 
-For example(e.g.), in JavaScript, you can use below methods for JSON.
+For example(e.g.), in JavaScript, you can use below methods.
 
 ```javasscript
-JSON.parse() -- To parse a JSON string into an object.
-JSON.stringify() -- To generate a JSON string from an object.
+JSON.parse(json_str) -- To parse a JSON string into an JavaScript object.
+JSON.stringify(js_object) -- To generate a JSON string from a JavaScript object.
 ```
