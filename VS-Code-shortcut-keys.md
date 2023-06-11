@@ -1,3 +1,8 @@
+### To open another instance of VSCode.
+```
+Command + Shift + N
+```
+
 ### To go to previous line in code.
 ```
 Control + (-)
