@@ -12,7 +12,8 @@ It also contains some small definitions and concepts.
 [MacBook Keyboard Shortcuts](wiki/MacBook-keyboard-shortcuts)\
 [MacBook Pro Intro](wiki/MacBook-Pro-Intro)\
 [Remove Command Quickly](wiki/Remove-Command-Quickly)\
-[Syntactic Sugar](wiki/Syntactic-sugar)
+[Syntactic Sugar](wiki/Syntactic-sugar)\
+[VS Code shortcut keys](wiki/VS-Code-shortcut-keys)
 
 
 
