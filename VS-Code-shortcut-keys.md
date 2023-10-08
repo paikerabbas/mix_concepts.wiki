@@ -18,6 +18,11 @@ Shift + Control + (-)
 Command + p
 ```
 
+### Open command Pallete (Kind of brain of VS Code)
+```
+Command + Shift + p
+```
+
 ### Open VS Code from terminal.
 Go to the source code directory and type (code .) and then press Enter.
 ```
@@ -34,3 +39,42 @@ Command + /
 ```
 Command + b
 ```
+
+### Toggle Terminal
+```
+Control + ~
+```
+
+### Quick Tabs (Show all the open files and allow to select any file)
+```
+Control + Tab
+```
+
+### Quickly duplicate line
+Take the cursor to the desired line and use the below command.
+```
+Shift + Option + Up/Down
+```
+
+### Move line Up/Down
+Go to the desired line and press the below command.
+```
+Option + Up/Down
+```
+
+### Multi Select Selection
+Take the cursor to the desired word and use the below command.
+```
+Option + d
+```
+And change as desired.
+
+
+### Multi Line Cursor
+Hold the Option key and click the desired places and type whatever you want.
+```
+Option + Click
+```
+
+
+
