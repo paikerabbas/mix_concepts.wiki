@@ -1,5 +1,7 @@
-Below are some short cut for MacBook keyboard
+### Keyboard shortcut for the German Layout keyboard.
 
+Below are some short cut for MacBook keyboard
+(For the German Layout Keyboard)
 
 To type the ~(told) symbol use the below shortcut
 ```
@@ -62,6 +64,7 @@ To minimise text
 Command + (-)
 ```
 
+### Below shortcut is for the Terminal.
 Clear the screen
 ```
 Command + k
