@@ -18,4 +18,19 @@ Shift + Control + (-)
 Command + p
 ```
 
+### Open VS Code from terminal.
+Go to the source code directory and type (code .) and then press Enter.
+```
+$ code .
+```
 
+### Toggle line comment
+Select the line which you want to comment and then press the below command.
+```
+Command + /
+```
+
+### Toggle Side bar(Left panel)
+```
+Command + b
+```
