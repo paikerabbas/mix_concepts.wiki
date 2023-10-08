@@ -76,5 +76,13 @@ Hold the Option key and click the desired places and type whatever you want.
 Option + Click
 ```
 
+### Search in a file(Find next/previous word)
+Select any word and press the below command
+```
+Command + G / Command + Shift + G 
+```
 
-
+### Global Search (Search in all files)
+```
+Shift + Command + F
+```
