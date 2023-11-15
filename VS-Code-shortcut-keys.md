@@ -1,4 +1,4 @@
-### To open another instance of VSCode.
+### To open another instance of VSCode:
 ```
 Command + Shift + N
 ```
