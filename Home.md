@@ -18,7 +18,7 @@ It also contains some small definitions and concepts.
 Below are the links for the business domain
 
 [What are the trading partners](wiki/What-are-the-trading-partners)\
-
+[How GDSN is related to PIM](wiki/How-GDSN-is-related-to-PIM)
 
 
 
