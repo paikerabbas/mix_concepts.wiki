@@ -1,7 +1,7 @@
 
 "Trading partners" refers to entities or organizations that engage in business transactions with each other. In the context of supply chain and commerce, trading partners typically collaborate to facilitate the exchange of goods, services, or information. Here are some common types of trading partners in a business context:
 
-# Manufacturers:
+### # Manufacturers:
 Companies that produce goods or products. They may be the original creators of the products or components.
 
 # Suppliers:
