@@ -15,6 +15,11 @@ It also contains some small definitions and concepts.
 [Syntactic Sugar](wiki/Syntactic-sugar)\
 [VS Code shortcut keys](wiki/VS-Code-shortcut-keys)
 
+Below are the links for the business domain
+
+[What are the trading partners](wiki/What-are-the-trading-partners)\
+
+
 
 
 
