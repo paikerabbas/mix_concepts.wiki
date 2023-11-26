@@ -1,28 +1,28 @@
 
 "Trading partners" refers to entities or organizations that engage in business transactions with each other. In the context of supply chain and commerce, trading partners typically collaborate to facilitate the exchange of goods, services, or information. Here are some common types of trading partners in a business context:
 
-### # Manufacturers:
+### Manufacturers:
 Companies that produce goods or products. They may be the original creators of the products or components.
 
-## # Suppliers:
+### Suppliers:
 Entities that provide raw materials, components, or services to manufacturers. Suppliers are essential partners in the production and assembly of goods.
 
-# Distributors:
+### Distributors:
 Businesses that buy products from manufacturers or wholesalers and then sell or distribute them to retailers or other intermediaries.
 
-# Retailers:
+### Retailers:
 Companies that sell products directly to end consumers. Retailers can operate physical stores, online platforms, or both.
 
-# Wholesalers:
+### Wholesalers:
 Intermediaries that purchase goods in large quantities from manufacturers and sell them in smaller quantities to retailers. They often play a role in the distribution process.
 
-# Logistics and Transportation Partners:
+### Logistics and Transportation Partners:
 Companies involved in the transportation, shipping, and logistics of goods from manufacturers to distributors, retailers, or end consumers.
 
-# Customers:
+### Customers:
 End users or businesses that purchase products or services. In the context of B2B (business-to-business) transactions, customers can be other businesses.
 
-# Service Providers:
+### Service Providers:
 Organizations that offer various services to support business operations, such as IT services, marketing agencies, financial services, etc.
 
 
