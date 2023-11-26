@@ -4,7 +4,7 @@
 ### # Manufacturers:
 Companies that produce goods or products. They may be the original creators of the products or components.
 
-# Suppliers:
+## # Suppliers:
 Entities that provide raw materials, components, or services to manufacturers. Suppliers are essential partners in the production and assembly of goods.
 
 # Distributors:
