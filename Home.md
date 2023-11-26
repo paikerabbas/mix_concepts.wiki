@@ -19,7 +19,8 @@ Below are the links for the business domain
 
 [What are the trading partners](wiki/What-are-the-trading-partners)\
 [How GDSN is related to PIM](wiki/How-GDSN-is-related-to-PIM)\
-[Launch a new product via PIM](wiki/Launch-a-new-product-via-PIM)
+[Launch a new product via PIM](wiki/Launch-a-new-product-via-PIM)\
+[Role of PIM](wiki/Role-of-PIM)
 
 
 
