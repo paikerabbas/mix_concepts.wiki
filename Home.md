@@ -39,3 +39,7 @@ https://academy.plytix.com/path-player?courseid=product-information-management&u
 
 https://www.upbhulekh.com/khet-ka-naksha-online-kaise-dekhe/
 
+
+
+https://www.gs1.org/standards/gs1-global-data-model/gdm-training-tool
+
