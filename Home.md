@@ -26,3 +26,4 @@ Below are the links for the business domain
 
 
 
+https://www.ibm.com/docs/en/imdm/10.1?topic=gds-global-location-number-gln
