@@ -27,3 +27,11 @@ Below are the links for the business domain
 
 
 https://www.ibm.com/docs/en/imdm/10.1?topic=gds-global-location-number-gln
+https://catsy.com/blog/how-pim-creates-value/
+https://byrd.io/en/?__hstc=53234231.f00fa26127080bf5055645991ca971a0.1701035257790.1701039742972.1701344923404.3&__hssc=53234231.1.1701344923404&__hsfp=2001682401
+https://www.pimworks.io/blog/what-is-gdsn-why-is-it-important/
+https://apimio.com/what-is-gdsn-and-how-does-it-work/
+https://apimio.com/gdsn-integration-with-pim/#:~:text=GDSN%20integration%20with%20PIM%20streamlines,chances%20of%20errors%20and%20inconsistencies.
+https://catsy.com/blog/category/pim/
+
+
