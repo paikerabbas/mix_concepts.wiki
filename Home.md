@@ -37,3 +37,5 @@ https://catsy.com/blog/category/pim/
 
 https://academy.plytix.com/path-player?courseid=product-information-management&unit=61dc2386780d71786c647d6bUnit
 
+https://www.upbhulekh.com/khet-ka-naksha-online-kaise-dekhe/
+
