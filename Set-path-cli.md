@@ -1,4 +1,4 @@
-Set path of the current directory
+Set path of the current directory (Applicable to the current terminal only)
 
 ```
 PATH="$(pwd):$PATH"
