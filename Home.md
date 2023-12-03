@@ -15,9 +15,8 @@ It also contains some small definitions and concepts.
 [Syntactic Sugar](wiki/Syntactic-sugar)\
 [VS Code shortcut keys](wiki/VS-Code-shortcut-keys)\
 [camel case to snake case](wiki/camel-case-to-snake-case)\
-[Mappings for the index](wiki/Mappings-for-the-index)
-
-
+[Mappings for the index](wiki/Mappings-for-the-index)\
+[Set path cli](wiki/Set-path-cli)
 
 
 Below are the links for the business domain
