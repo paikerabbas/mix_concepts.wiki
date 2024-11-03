@@ -16,7 +16,9 @@ It also contains some small definitions and concepts.
 [VS Code shortcut keys](wiki/VS-Code-shortcut-keys)\
 [camel case to snake case](wiki/camel-case-to-snake-case)\
 [Mappings for the index](wiki/Mappings-for-the-index)\
-[Set path cli](wiki/Set-path-cli)
+[Set path cli](wiki/Set-path-cli)\
+[IntelliJ shortcut keys](wiki/IntelliJ-shortcut-keys)
+
 
 
 Below are the links for the business domain
