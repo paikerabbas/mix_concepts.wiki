@@ -29,3 +29,16 @@ Below are the shortcut keys for debugging in the Chrome DevTools
 | F11                     |   Step Into (This will go inside method call)                        |
 | F12                     |   Close DevTools/end debugging                                       |
 | Ctrl + p                |   Open source code file in the DevTools                              |
+
+
+
+
++--+--+--+--+--+
+|  |  |  |  |  |
++--+--+--+--+--+
+|  |  |  |  |  |
++--+--+--+--+--+
+|  |  |  |  |  |
++--+--+--+--+--+
+|  |  |  |  |  |
++--+--+--+--+--+
