@@ -1,11 +1,4 @@
-This is the page for the shortcut keys of the IntelliJ ide
-
-| Short Cut         | Details | Price |
-| :---------------- | :------: | ----: |
-| Python Hat        |   True   | 23.99 |
-| SQL Hat           |   True   | 23.99 |
-| Codecademy Tee    |  False   | 19.99 |
-| Codecademy Hoodie |  False   | 42.99 |
+This is the page for the shortcut keys of the IntelliJ IDE
 
 
 | Short Cut               | Details                                                         |
@@ -24,3 +17,13 @@ This is the page for the shortcut keys of the IntelliJ ide
 | Ctrl + Alt + O          |   Optimize imports(never import package/class, Only optimize)   |
 | Ctrl + F12              |   Open methods in pop up with all method and variables          |
 
+
+Below are the shortcut keys for debugging in the Chrome DevTools
+
+| Short Cut               | Details                                                              |
+| :---------------------- | :------------------------------------------------------------------- |
+| F8                      |   Run/Execute (This will jump to another breakpoint)                 |
+| F10                     |   Step Over (This will be used for step by step line debugging)      |
+| F11                     |   Step Into (This will go inside method call)                        |
+| F12                     |   Close DevTools/end debugging                                       |
+| Ctrl + p                |   Open source code file in the DevTools                              |
