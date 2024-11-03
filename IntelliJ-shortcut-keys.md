@@ -9,7 +9,7 @@ This is the page for the shortcut keys of the IntelliJ ide
 
 
 | Short Cut               | Details                                                         |
-| :---------------------- | :-------------------------------------------------------------: |
+| :---------------------- | :-------------------------------------------------------------- |
 | Ctrl + Shift + F        |   Search a word in all files in a project                       |
 | Ctrl + Shift + N        |   Search for a file by name                                     |
 | Ctrl + N                |   Open any class quickly                                        |
